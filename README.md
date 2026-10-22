@@ -16,8 +16,4 @@
 [![For Optimzely CMS 12](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=OptimizelyCms13ReadinessScanner)](https://github.com/adnanzameer/OptimizelyCms13ReadinessScanner)
 [![For Optimzely CMS](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=OptiXMLResourceBuilder)](https://github.com/adnanzameer/OptiXMLResourceBuilder)
 
-[![For Optimzely CMS 11](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=AdvancedTaskManager)](https://github.com/adnanzameer/AdvancedTaskManager)
-[![For Optimzely CMS 11](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=SEOBOOST)](https://github.com/adnanzameer/SEOBOOST)
-
-[![For Optimzely CMS 12](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=birgitzprinz&repo=epi-content-type-usage)](https://github.com/birgitzprinz/epi-content-type-usage)
 [![Windows App](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=JSON-Splitter)](https://github.com/adnanzameer/JSON-Splitter)
