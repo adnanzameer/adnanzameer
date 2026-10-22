@@ -13,6 +13,7 @@
 [![For Optimzely CMS 12](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=A2Z.EPiServer.MarketingAutomationIntegration.Mailchimp)](https://github.com/adnanzameer/A2Z.EPiServer.MarketingAutomationIntegration.Mailchimp)
 [![For Optimzely CMS 12](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=optimizely-tiny-ai)](https://github.com/adnanzameer/optimizely-tiny-ai)
 
+[![For Optimzely CMS 12](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=OptimizelyCms13ReadinessScanner)](https://github.com/adnanzameer/OptimizelyCms13ReadinessScanner)
 [![For Optimzely CMS](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=OptiXMLResourceBuilder)](https://github.com/adnanzameer/OptiXMLResourceBuilder)
 
 [![For Optimzely CMS 11](https://github-readme-stats-zeta-self-15.vercel.app/api/pin/?username=adnanzameer&repo=AdvancedTaskManager)](https://github.com/adnanzameer/AdvancedTaskManager)
